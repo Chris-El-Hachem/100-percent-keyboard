@@ -1,0 +1,3 @@
+[submodule "kicad-project/libraries/MX_V2"]
+	path = kicad-project/libraries/MX_V2
+	url = https://github.com/ai03-2725/MX_V2
